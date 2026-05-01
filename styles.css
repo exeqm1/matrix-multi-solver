@@ -1,0 +1,88 @@
+:root {
+    --azul-oscuro: #011C26;
+    --azul-medio: #024959;
+    --azul-claro: #02718a;
+    --blanco: #F2ECE4;
+    --marron-oscuro: #402D1C;
+    --marron-claro: #A67951;
+}
+
+body {
+    background-color: var(--azul-oscuro);
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.container h1, p {
+    color: var(--blanco);
+    font-family: "Roboto Condensed", sans-serif;
+}
+
+.input-section {
+    background-color: var(--azul-medio);
+    border-radius: 5px;
+    margin: 5px;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 20px;
+    width: 100%;
+    max-width: 600px;
+    
+}
+
+.input-section h2, label {
+    color: var(--blanco);
+    font-family: "Roboto Condensed", sans-serif;
+    margin-bottom: 5px;
+}
+
+.controls {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.controls input {
+    background-color: var(--azul-claro);
+    border-radius: 5px;
+    border: 2px solid var(--azul-claro);
+    padding: 5px;
+    
+}
+
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+input:focus {
+  outline: none; 
+  border: 2px solid #3498db;
+}
+
+.matrix-container {
+    background-color: var(--azul-medio);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.matrix-container input {
+    width: 100%;
+    min-width: none;
+    max-width: 60px;
+    box-sizing: border-box;
+    
+}
